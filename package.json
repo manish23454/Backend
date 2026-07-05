@@ -1,0 +1,26 @@
+{
+  "name": "chai_backend",
+  "version": "1.0.0",
+  "description": "this is for the learning perpose",
+  "homepage": "https://github.com/manish23454/Backend#readme",
+  "bugs": {
+    "url": "https://github.com/manish23454/Backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manish23454/Backend.git"
+  },
+  "license": "ISC",
+  "author": "manish kumar sah",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
