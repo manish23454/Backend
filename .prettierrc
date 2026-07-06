@@ -1,11 +1,9 @@
 {
-  "tabWidth": 2,
+  "tabWidth": 4,
   "useTabs": true,
   "semi": true,
   "singleQuote": false,
   "bracketSpacing": true,
   "jsxBracketSameLine": true,
-  "arrowParens": "avoid",
-  "requirePragma": false,
-  "insertPragma": false
+  "arrowParens": "always"
 }
