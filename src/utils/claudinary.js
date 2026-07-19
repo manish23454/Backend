@@ -25,3 +25,6 @@ const uploadOnClaudinary = async (localFilePath) => {
         return null;
     }
 }
+
+
+export default uploadOnClaudinary;
